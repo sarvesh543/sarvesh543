@@ -1,13 +1,9 @@
 <h1 align="center">Hi 👋, I'm Sarvesh Jadhav</h1>
-<h3 align="center">A passionate fullstack developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sarvesh543&label=Profile%20views&color=0e75b6&style=flat" alt="sarvesh543" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sarvesh543" alt="sarvesh543" /></a> </p>
 
-- 🌱 I’m currently pursuing **B.Tech. CSE from IIT Mandi**
-
-- 💬 Ask me about **react, nextjs**
 
 - 📫 How to reach me **sarveshjadhav543@gmail.com**
 
