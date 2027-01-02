@@ -7,7 +7,6 @@
 
 - 📫 How to reach me **sarveshjadhav543@gmail.com**
 
-- ⚡ Fun fact **What is fun?**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
